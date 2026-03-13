@@ -1,0 +1,195 @@
+* { 
+    margin: 0px; 
+    padding: 0px; 
+    box-sizing: border-box; 
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+body { 
+    background-color:#ffffff00; 
+    background-repeat: repeat;
+    
+}
+.logo { 
+    font-size: 25px; 
+    color:#000000; 
+    text-decoration: none; 
+}
+.header { 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    padding: 20px 10px; 
+    background-color: yellow;
+    display: flex; 
+    justify-content: space-between; 
+    z-index: 100;
+}
+.navbar {
+    display: flex; 
+    gap: 35px;    
+}
+html { 
+    scrollbar-width:auto
+}
+.navbar a {
+    color: #000; 
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s; 
+}
+.navbar a:hover, 
+.navbar :active { 
+     color:#000000; 
+
+}
+.home {
+    height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background: #000; /* Black background like the tutorial */
+}
+
+.home-content {
+    max-width: 600px;
+    color: white;
+    font-size: 20px; 
+}
+.home-content h1 { 
+    color:#ebfd4c
+}
+/* The Circular Image */
+.home-img img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%; /* Makes it a circle */
+    border: 10px solid #ebfd4c; /* The yellow ring from your sketch */
+    object-fit: cover;
+}
+span {
+    color: #ebfd4c
+}
+.about { 
+    min-height: 100vh; /* This ensures it's at least the full screen height but can grow */
+    padding-bottom: 50px; /* Gives some breathing room at the bottom */
+    display: flex;
+    align-items: center;
+    padding: 0 10%; 
+    background: #000000; 
+    font-size: 20px; 
+
+}
+.about-content { 
+    max-width: 800px; 
+    color: white; 
+} 
+.about-content h1 { 
+    color: yellow;
+}
+.about-content p { 
+    align-items: center;
+
+
+}
+/* Container for the whole section */
+/* Tables */
+.skills {
+  min-height: 100vh; /* This ensures it's at least the full screen height but can grow */
+    padding-bottom: 50px; /* Gives some breathing room at the bottom */
+    display: flex;
+    align-items: center;
+    padding: 0 10%; 
+    background: #000000; 
+    font-size: 20px; 
+
+
+
+}
+.skills-content { 
+    max-width: 800px; 
+    color: white; 
+}
+.skills h1 {
+  margin-bottom: 30px;
+  font-family: Times New Roman; 
+  font-size: 50px;  color: #ebfd4c; /* white header text */
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  padding: 0 10px;  
+    
+
+
+}
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 0 auto; /* center table */
+  background-color: #ffffff; /* keep table white for contrast */
+  border-radius: 15px;
+  overflow: hidden;
+  font-family: sans-serif;
+  color: #000000; /* black table text */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* subtle shadow */
+}
+th, td {
+  border: 1px solid #333333;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+th {
+  background-color: #dddddd;
+  font-weight: bold;
+}
+
+.reminder { 
+    height: 100vh;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 0 10%;
+    background: #000; /* Black background like the tutorial */
+}
+.reminder-content { 
+     max-width: 800px; 
+     color: white; 
+     
+}
+.reminder h1 { 
+     color: yellow;
+}
+.reminder p { 
+    align-items: center;
+}
+.reminder-img {
+    border-radius: 1em;
+    overflow: hidden;  
+    width: 800px;   
+    padding: 20px;     /* Or whatever size you settled on */
+    height: auto;
+}
+.reminder-link { 
+    color: #ffff00;         /* Yellow para match sa theme mo */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.reminder-link a:hover {
+    text-decoration: underline;
+    color: white;           /* Magpapalit ng kulay pag hinover */
+}
+
+footer { 
+    background-color: #ebfd4c;
+    padding: 20px;
+    font-size: 20px; 
+    margin-top: auto;
+    display: flex;          
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+}
